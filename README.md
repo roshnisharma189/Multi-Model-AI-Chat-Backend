@@ -1,5 +1,5 @@
 
-# 🗄️Multi-Model AI Chat Backend (ChatGPT Clone)
+#🤖Multi-Model AI Chat Backend (ChatGPT Clone)
 A scalable Node.js, Express, and MongoDB REST API powered by OpenRouter for multi-model AI conversations. It solves MongoDB document size limits and high LLM token costs by separating users, chats, and messages into normalized collections and automatically summarizing older messages in the background. Secured with JWT httpOnly cookie authentication, bcrypt password hashing, Zod validation, and 5-hour per-user token quota rate limiting.
 
 
